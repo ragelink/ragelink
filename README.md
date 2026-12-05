@@ -1,5 +1,7 @@
 ### Hi there 👋
 
+[![@ragelink's GitHub Wrapped 2026](https://git-wrapped.com/api/github/wrapped-card?username=ragelink&theme=0)](https://git-wrapped.com/2026/ragelink)
+
 <!--
 **ragelink/ragelink** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
